@@ -1,2 +1,15 @@
+# Runtime (the shared venv ../edit-flows-guidance-demo/.venv has all of these)
 numpy
 matplotlib
+torch
+torchtyping
+einops
+numba
+levenshtein
+tqdm
+pandas
+ipykernel
+nbconvert
+# LPDP tests and the notebook -> script auto-export
+pytest
+jupytext

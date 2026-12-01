@@ -1,2 +1,14 @@
 *.pt
 __pycache__/
+.env
+results/
+.pytest_cache/
+eval_out/
+logs/
+.sine_ef.tmp.py
+scripts/
+.claude/
+.githooks/
+pytest.ini
+tests/
+
